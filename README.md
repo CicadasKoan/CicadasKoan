@@ -1,4 +1,4 @@
-## Hi there 👋
+## I am currently working on an associates degree in cybersecurity, passing time on THM doing CTF's and learning digital forensics, cryptography, and computer programming.
 
 <!--
 **CicadasKoan/CicadasKoan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
